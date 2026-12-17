@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "TripSmart",
+    "slug": "tripsmart",
+    "scheme": "tripsmart",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": false }
+  }
+}
